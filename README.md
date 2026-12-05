@@ -7,7 +7,7 @@ Want to chat? Feel free to send me a message :mailbox_with_mail:, a follow :bird
 [![Outlook](https://img.shields.io/badge/esslinger.k@northeastern.edu-0078D4?style=flat&logo=microsoft-outlook&logoColor=white)](mailto:esslinger.k@northeastern.edu)
 
 ## Bio
-- :man_technologist: I'm working as a Software Engineer at Flow Traders in Amsterdam, The Netherlands.
+- :man_technologist: I'm working as a Research Engineer at Flow Traders in Amsterdam, The Netherlands.
 - :mortar_board: Master of Science in Computer Science from [Northeastern University](https://www.northeastern.edu) in the [Khoury College of Computer Sciences](https://www.khoury.northeastern.edu) in Boston, Massachusetts. Graduated December 2022. Co-advised by [Chris Amato](https://llpr.ccs.neu.edu/) and [Robert Platt](https://www2.ccs.neu.edu/research/helpinghands/), worked on using transformers to solve challenging, partially observable tasks with reinforcement learning
 - :mortar_board: Bachelor of Science in Computer Science and Mathematics with a minor in Data Science from [Temple University](https://www.temple.edu/) in Philadelphia, Pennsylvania. Graduated Summa Cum Laude in May 2020
 - :eagle: Achieved the rank of [Eagle Scout](https://en.wikipedia.org/wiki/Eagle_Scout)
@@ -24,11 +24,9 @@ Want to chat? Feel free to send me a message :mailbox_with_mail:, a follow :bird
 
 ## More about me
 - :biking_man: Casual city biker
-- :ping_pong: Pickleball and Table Tennis fanatic
-- :canoe: Beginner rower
-- :video_game: Teamfight Tactics and Magic: the Gathering player
-- :basketball: 76ers fans
-- :football: Ravens and Eagles fan
-- :coffee: Latte art amateur
+- :ping_pong: Pickleball fanatic
+- :coffee: Espresso nerd and Latte art amateur
+- :keyboard: Mechanical Keyboard enthusiast
+- :hiking_boot: Avid hiker
 - :ice_skate: Learning to ice skate
 - :scroll: Check out my resume [here](resume.pdf)
